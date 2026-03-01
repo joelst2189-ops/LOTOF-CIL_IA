@@ -1,0 +1,27 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  background-color: var(--color-background);
+  /* Sidebar width is handled in Sidebar.css via margin, 
+     but using flex here allows for a more standard layout flow if we change sidebar strategy */
+  margin-left: 250px;
+  /* Matching Sidebars fixed width */
+  width: calc(100% - 250px);
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  main {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 60px;
+    /* Aproximado header movel */
+  }
+}

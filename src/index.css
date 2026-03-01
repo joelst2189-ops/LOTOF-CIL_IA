@@ -1,0 +1,74 @@
+:root {
+  /* Colors - Premium Lotofacil Palette */
+  --color-primary: #8e44ad;
+  /* Deep Purple */
+  --color-primary-light: #9b59b6;
+  --color-primary-dark: #6c3483;
+  --color-secondary: #f4f6f7;
+  --color-accent: #e056fd;
+  /* Vibrant Pink/Purple */
+
+  --color-text: #2c3e50;
+  --color-text-light: #7f8c8d;
+  --color-background: #f0f3f8;
+  /* Soft Blue-Grey */
+  --color-card: #ffffff;
+  --color-border: #dfe6e9;
+
+  --color-success: #00b894;
+  --color-danger: #d63031;
+  --color-warning: #fdcb6e;
+
+  /* Typography */
+  --font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  /* Modern Geometric Sans */
+  --font-size-base: 16px;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  /* Shadows - Neumorphic / Soft */
+  --shadow-sm: 0 2px 4px rgba(142, 68, 173, 0.1);
+  --shadow-md: 0 8px 16px rgba(142, 68, 173, 0.12);
+  --shadow-lg: 0 16px 32px rgba(142, 68, 173, 0.15);
+  --shadow-glow: 0 0 20px rgba(142, 68, 173, 0.4);
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background-attachment: fixed;
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 var(--spacing-sm) 0;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

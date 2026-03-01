@@ -1,0 +1,28 @@
+# --- DEPENDÊNCIAS (As pastas mais pesadas) ---
+node_modules/
+__pycache__/
+env/
+venv/
+.env
+.env.local
+
+# --- ARQUIVOS DE RESULTADO (O que o PC cria sozinho) ---
+dist/
+build/
+.next/
+out/
+*.exe
+
+# --- ARQUIVOS DO SISTEMA E FERRAMENTAS ---
+Thumbs.db
+desktop.ini
+*.log
+.claude/
+.vscode/
+.antigravity/
+
+# --- ARQUIVOS DE TESTE ---
+_VERIFICACAO_FINAL
+BADGES_FIX_README
+BEFORE_AFTER
+CHECKLIST_MANUTENCAO_DADOS

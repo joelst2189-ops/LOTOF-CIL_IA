@@ -1,0 +1,63 @@
+.stat-card {
+    background-color: var(--color-card);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-left: 4px solid transparent;
+}
+
+.stat-card.border-primary {
+    border-left-color: var(--color-primary);
+}
+
+.stat-card.border-success {
+    border-left-color: var(--color-success);
+}
+
+.stat-card.border-warning {
+    border-left-color: var(--color-warning);
+}
+
+.stat-card.border-danger {
+    border-left-color: var(--color-danger);
+}
+
+.stat-title {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    font-size: var(--font-size-xl);
+    font-weight: 800;
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    margin: 0;
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.text-warning {
+    color: var(--color-warning);
+}
+
+.text-danger {
+    color: var(--color-danger);
+}

@@ -1,0 +1,156 @@
+========================================
+  LOTO-FACIL ANALYSIS SYSTEM v1.0
+  GUIA RÁPIDO DE INÍCIO
+========================================
+
+BEM-VINDO! 👋
+
+Este sistema gera 10 palpites inteligentes para
+a Lotofácil baseado em análise estatística dos
+últimos 10 sorteios.
+
+========================================
+  COMO COMEÇAR (3 PASSOS SIMPLES)
+========================================
+
+1. ABRA O SISTEMA
+   ├─ Windows: Duplo clique em "ABRIR_LOTOFACIL.bat"
+   ├─ PowerShell: Execute "ABRIR_LOTOFACIL.ps1"
+   └─ Manual: Abra terminal em na pasta e digite: npm run dev
+
+2. AGUARDE A PÁGINA CARREGAR
+   └─ Navegador abrirá em http://localhost:5173
+
+3. CLIQUE EM "PALPITES RECOMENDADOS"
+   └─ Menu esquerdo → "🎯 Palpites Recomendados"
+
+========================================
+  COMO USAR OS PALPITES
+========================================
+
+✓ VER OS 10 PALPITES
+  1. Clique em "🎯 Palpites Recomendados"
+  2. Veja os 10 números com as bolinhas
+  3. Observe as estatísticas
+
+✓ COPIAR UM PALPITE
+  1. Clique no botão "📋 Copiar"
+  2. Os números serão copiados automaticamente
+  3. Cole em qualquer formulário de jogo
+
+✓ VER DETALHES
+  1. Clique em "▶ Mais Detalhes" em qualquer jogo
+  2. Veja a análise estatística completa
+  3. Clique em "▼ Menos Detalhes" para fechar
+
+✓ FILTRAR POR CONFIANÇA
+  1. Clique em "Alta Confiança (2)" no topo
+  2. Veja apenas os 2 melhores palpites
+  3. Clique em "Todos (10)" para voltar
+
+========================================
+  DESTAQUES
+========================================
+
+⭐ JOGOS COM ALTA CONFIANÇA:
+   - JOGO 2: 02-03-04-06-08-09-10-11-14-15-17-20-21-23-25
+   - JOGO 8: 01-02-03-04-06-08-09-10-15-16-19-20-21-23-24
+
+📊 ESTATÍSTICAS:
+   - Soma Média: 191
+   - Repetidos Média: 9.1
+   - Todos os 10 palpites têm 100% dos critérios atendidos
+
+========================================
+  GERAR NOVOS PALPITES
+========================================
+
+Para atualizar com as análises mais recentes:
+
+1. Duplo clique em "gerar_novos_palpites.bat"
+2. Aguarde a geração (leva alguns segundos)
+3. Atualize a página no navegador (F5)
+4. Os novos palpites aparecerão automaticamente
+
+========================================
+  ESTRUTURA DO PROJETO
+========================================
+
+Arquivos Importantes:
+├─ ABRIR_LOTOFACIL.bat      ← Clique aqui para abrir!
+├─ gerar_novos_palpites.bat ← Para gerar novos palpites
+├─ INSTRUCOES.md            ← Manual completo
+├─ RESUMO_IMPLEMENTACAO.md  ← Detalhes técnicos
+└─ gerador_palpites.py      ← Motor de geração
+
+Dados:
+└─ src/services/palpites.json ← Os 10 palpites (dados)
+
+Interface Web:
+├─ src/pages/Palpites.jsx      ← Página de palpites
+└─ src/pages/Palpites.css      ← Estilos
+
+========================================
+  PROBLEMAS COMUNS
+========================================
+
+❌ Erro: "Não consigo abrir o arquivo .bat"
+✅ Solução: Clique com direito → "Executar como administrador"
+
+❌ Erro: "Porta 5173 já está em uso"
+✅ Solução: Feche outros navegadores ou terminal com npm rodando
+
+❌ Erro: "Página em branco"
+✅ Solução: Pressione F5 para recarregar a página
+
+❌ Erro: "Não vejo os palpites"
+✅ Solução: Clique em "🎯 Palpites Recomendados" no menu lateral
+
+========================================
+  REQUISITOS DO SISTEMA
+========================================
+
+Necessário:
+✓ Windows 7+ / Mac / Linux
+✓ Node.js 16+ instalado (npm)
+✓ Navegador moderno (Chrome, Firefox, Edge, Safari)
+
+Opcional:
+○ Python 3.8+ (apenas para gerar novos palpites)
+
+========================================
+  DICAS IMPORTANTES
+========================================
+
+💡 Use os JOGOS 2 e 8 para máxima confiança
+💡 Combine números de vários palpites para diversificar
+💡 Sempre verifique os critérios (clique em "Mais Detalhes")
+💡 Gere novos palpites periodicamente para ter dados atualizados
+💡 A Lotofácil é um jogo de azar - use responsavelmente!
+
+========================================
+  PRÓXIMOS PASSOS
+========================================
+
+1. ✅ Abra o sistema clicando em ABRIR_LOTOFACIL.bat
+2. ✅ Vá para "🎯 Palpites Recomendados"
+3. ✅ Copie os números que deseja
+4. ✅ Compare com os resultados anteriores
+5. ✅ Jogue com inteligência!
+
+========================================
+  SUPORTE
+========================================
+
+Dúvidas? Consulte:
+1. INSTRUCOES.md (guia completo)
+2. RESUMO_IMPLEMENTACAO.md (detalhes técnicos)
+3. Console do navegador (F12) para verificar erros
+
+========================================
+
+Desenvolvido com ❤️ usando Python + React + Vite
+
+Boa sorte! 🍀
+
+========================================
